@@ -31,21 +31,29 @@ I love turning ideas into real projects, experimenting with new technologies, an
 
 ## 🛠️ Tech Stack & Tools
 
-### Frontend Development
+### 🎨 Frontend Development
 
-![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap)
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,reactnative,tailwind,bootstrap)
 
-### Backend Development
+### ⚙️ Backend Development
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,java,spring,python,flask)
 
-### Databases
+### 🗄️ Databases
 
-![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgres,oracle)
+![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgres,oracle,firebase)
 
-### Tools & Platforms
+### 🔧 Development Tools & Platforms
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm,vercel)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm,vercel,githubactions)
+
+### 📱 Mobile App Development
+
+![Mobile](https://skillicons.dev/icons?i=reactnative,expo,androidstudio)
+
+### 💻 Programming Languages
+
+![Languages](https://skillicons.dev/icons?i=javascript,typescript,java,python)
 
 ---
 
