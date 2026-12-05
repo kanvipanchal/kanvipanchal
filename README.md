@@ -47,54 +47,6 @@ I enjoy transforming ideas into functional digital products, solving real-world 
 
 ---
 
-## 🚀 Featured Projects
-
-### 💼 BuildStack
-**Organizational Project Management Platform**
-
-A secure internal web application designed to manage development ideas, projects, tasks and team collaboration through a structured workflow.
-
-[Explore my GitHub repositories](https://github.com/kanvipanchal?tab=repositories)
-
-### 🎬 CineMate
-**Movie Detail Web Application**
-
-A web application focused on displaying movie-related information through an organized interface.
-
-### 🛒 E-commerce Cart
-**E-commerce Web Application**
-
-A shopping application project focused on e-commerce functionality.
-
-### 🌐 Personal Portfolio
-**Developer Portfolio Website**
-
-Explore my work, development skills and projects.
-
-[Visit My Portfolio](https://kanvipanchal.netlify.app/)
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kanvipanchal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kanvipanchal&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-### 🔥 Contribution Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=kanvipanchal&theme=tokyonight&hide_border=true)
-
-### 📈 Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kanvipanchal&theme=tokyo-night&hide_border=true&area=true)
-
-### 🏆 GitHub Achievements
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=kanvipanchal&theme=tokyonight&no-frame=true&no-bg=true&column=4)
-
----
-
 ## 🌐 Let's Connect!
 
 I'm always interested in connecting with developers, collaborating on interesting projects and exploring new opportunities.
