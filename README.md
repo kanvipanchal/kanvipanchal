@@ -1,22 +1,12 @@
 # ✨ Hi, I'm Kanvi Panchal!
 
-\<!-- Animated Header -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:7B2FF7&height=200&section=header&text=KANVI%20PANCHAL&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER&descAlignY=55&descSize=18)
 
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer;React.js+%7C+Next.js+%7C+Node.js;Java+%7C+Spring+Boot+%7C+MongoDB;Building+Ideas+Into+Real+Applications)
 
-
-\<p align="center">
-&#x20; \<a href="[https://kanvipanchal.netlify.app/](https://kanvipanchal.netlify.app/)">
-&#x20;   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer;React.js+%7C+Next.js+%7C+Node.js;Java+%7C+Spring+Boot+%7C+MongoDB;Building+Ideas+Into+Real+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Web+Developer;React.js+%7C+Next.js+%7C+Node.js;Java+%7C+Spring+Boot+%7C+MongoDB;Building+Ideas+Into+Real+Applications)" alt="Typing SVG" />
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/kanvipanchal](https://github.com/kanvipanchal)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=kanvipanchal&style=for-the-badge&color=7B2FF7](https://komarev.com/ghpvc/?username=kanvipanchal\&style=for-the-badge\&color=7B2FF7)" alt="Profile Views"/>
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Full%20Stack%20Development-blueviolet?style=for-the-badge](https://img.shields.io/badge/Focus-Full%20Stack%20Development-blueviolet?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Open%20to-Learning-success?style=for-the-badge](https://img.shields.io/badge/Open%20to-Learning-success?style=for-the-badge)"/>
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=kanvipanchal&style=for-the-badge&color=7B2FF7)
+![Developer](https://img.shields.io/badge/Developer-Full%20Stack-7B2FF7?style=for-the-badge)
+![Learning](https://img.shields.io/badge/Always-Learning-blue?style=for-the-badge)
 
 ---
 
@@ -26,12 +16,12 @@ Hello! I'm **Kanvi Panchal**, a Full Stack Developer passionate about building m
 
 I enjoy transforming ideas into functional digital products, solving real-world problems and continuously exploring new technologies.
 
-- 💻 Interested in Full Stack Web Development.
-- 🚀 Building applications using React.js, Next.js and Node.js.
-- ☕ Exploring Java, Spring Boot and backend architecture.
-- 🗄️ Working with SQL and NoSQL databases.
-- 🎨 Interested in clean UI/UX and modern web experiences.
-- 🌱 Continuously learning, experimenting and improving.
+- 💻 Full Stack Web Developer
+- 🚀 Building applications using React.js, Next.js and Node.js
+- ☕ Exploring Java, Spring Boot and backend architecture
+- 🗄️ Working with SQL and NoSQL databases
+- 🎨 Interested in modern UI/UX and responsive design
+- 🌱 Continuously learning and improving my development skills
 
 **My goal:** Build meaningful software that combines great design with powerful functionality.
 
@@ -41,77 +31,67 @@ I enjoy transforming ideas into functional digital products, solving real-world 
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap)" />
-\</p>
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap)
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,java,spring,python,flask](https://skillicons.dev/icons?i=nodejs,express,java,spring,python,flask)" />
-\</p>
+![Backend](https://skillicons.dev/icons?i=nodejs,express,java,spring,python,flask)
 
 ### Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,oracle](https://skillicons.dev/icons?i=mongodb,mysql,postgres,oracle)" />
-\</p>
+![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgres,oracle)
 
 ### Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm,vercel](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm,vercel)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm,vercel)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. BuildStack
-
+### 💼 BuildStack
 **Organizational Project Management Platform**
 
 A secure internal web application designed to manage development ideas, projects, tasks and team collaboration through a structured workflow.
 
-### 2. CineMate
+[Explore my GitHub repositories](https://github.com/kanvipanchal?tab=repositories)
 
+### 🎬 CineMate
 **Movie Detail Web Application**
 
 A web application focused on displaying movie-related information through an organized interface.
 
-### 3. E-commerce Cart
-
+### 🛒 E-commerce Cart
 **E-commerce Web Application**
 
 A shopping application project focused on e-commerce functionality.
 
-### 4. Personal Portfolio
-
+### 🌐 Personal Portfolio
 **Developer Portfolio Website**
 
-A personal portfolio showcasing my development work, skills and projects.
+Explore my work, development skills and projects.
 
-\<p align="center">   \<a href="[https://github.com/kanvipanchal/BuildStack](https://github.com/kanvipanchal/BuildStack)">     \<img src="[https://img.shields.io/badge/BuildStack-View%20Repository-7B2FF7?style=for-the-badge&logo=github](https://img.shields.io/badge/BuildStack-View%20Repository-7B2FF7?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://github.com/kanvipanchal/CineMate](https://github.com/kanvipanchal/CineMate)">     \<img src="[https://img.shields.io/badge/CineMate-View%20Repository-243B55?style=for-the-badge&logo=github](https://img.shields.io/badge/CineMate-View%20Repository-243B55?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://github.com/kanvipanchal/kanvipanchal-portfolio](https://github.com/kanvipanchal/kanvipanchal-portfolio)">     \<img src="[https://img.shields.io/badge/Portfolio-View%20Repository-7B2FF7?style=for-the-badge&logo=github](https://img.shields.io/badge/Portfolio-View%20Repository-7B2FF7?style=for-the-badge\&logo=github)"/>   \</a> \</p>
-
-\<p align="center">   \<a href="[https://github.com/kanvipanchal?tab=repositories](https://github.com/kanvipanchal?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore-All%20Repositories-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore-All%20Repositories-blue?style=for-the-badge\&logo=github)"/>   \</a> \</p>
+[Visit My Portfolio](https://kanvipanchal.netlify.app/)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=kanvipanchal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=kanvipanchal\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&rank_icon=github)" alt="GitHub Statistics"/>   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kanvipanchal&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=kanvipanchal\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages"/> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kanvipanchal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kanvipanchal&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
 ### 🔥 Contribution Streak
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=kanvipanchal&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kanvipanchal\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=kanvipanchal&theme=tokyonight&hide_border=true)
 
 ### 📈 Contribution Activity
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=kanvipanchal&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=kanvipanchal\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Graph"/> \</p>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kanvipanchal&theme=tokyo-night&hide_border=true&area=true)
 
-### 🏆 GitHub Trophies
+### 🏆 GitHub Achievements
 
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=kanvipanchal&theme=tokyonight&no-frame=true&no-bg=true&column=4](https://github-profile-trophy.vercel.app/?username=kanvipanchal\&theme=tokyonight\&no-frame=true\&no-bg=true\&column=4)" alt="GitHub Trophies"/> \</p>
+![Trophies](https://github-profile-trophy.vercel.app/?username=kanvipanchal&theme=tokyonight&no-frame=true&no-bg=true&column=4)
 
 ---
 
@@ -119,13 +99,18 @@ A personal portfolio showcasing my development work, skills and projects.
 
 I'm always interested in connecting with developers, collaborating on interesting projects and exploring new opportunities.
 
-\<p align="center">   \<a href="[https://kanvipanchal.netlify.app/](https://kanvipanchal.netlify.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-7B2FF7?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/kanvi-panchal-65951a313/](https://www.linkedin.com/in/kanvi-panchal-65951a313/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/kanvipanchal](https://github.com/kanvipanchal)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kanvipanchal.netlify.app/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanvi-panchal-65951a313/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kanvipanchal)
 
 ---
 
-\<p align="center">   \*\*💜 Thanks for visiting my profile!\*\*
+## 💜 Developer Mindset
 
-*Code. Create. Innovate. Repeat.*
+> "Great software is built with curiosity, creativity and continuous learning."
 
-\</p>
+**Code. Create. Innovate. Repeat.**
 
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:243B55,100:141E30&height=120&section=footer)
