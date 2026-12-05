@@ -12,18 +12,20 @@
 
 ## 👩‍💻 About Me
 
-Hello! I'm **Kanvi Panchal**, a Full Stack Developer passionate about building modern, responsive and scalable web applications.
+Hey! I'm **Kanvi Panchal**, a Full Stack Developer who enjoys building websites and applications that are both useful and easy to use.
 
-I enjoy transforming ideas into functional digital products, solving real-world problems and continuously exploring new technologies.
+I love turning ideas into real projects, experimenting with new technologies, and figuring out how things work behind the scenes. For me, there's always something new to learn and something better to build.
 
-- 💻 Full Stack Web Developer
-- 🚀 Building applications using React.js, Next.js and Node.js
-- ☕ Exploring Java, Spring Boot and backend architecture
-- 🗄️ Working with SQL and NoSQL databases
-- 🎨 Interested in modern UI/UX and responsive design
-- 🌱 Continuously learning and improving my development skills
+- 💻 I enjoy working on both frontend and backend development.
+- 🚀 I work with React.js, Next.js and Node.js to build web applications.
+- 📱 I also work with React Native to explore mobile app development.
+- ☕ I'm exploring Java and Spring Boot to strengthen my backend skills.
+- 🐍 I enjoy working with Python and exploring its possibilities.
+- 🗄️ I work with databases like MongoDB, MySQL and Oracle.
+- 🎨 I like creating clean interfaces and making applications feel smooth and intuitive.
+- 🌱 Always learning, building projects and finding new ways to improve.
 
-**My goal:** Build meaningful software that combines great design with powerful functionality.
+**What I love most:** Taking an idea, bringing it to life through code, and seeing it turn into something people can actually use.
 
 ---
 
