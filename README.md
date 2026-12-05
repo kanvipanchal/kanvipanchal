@@ -33,27 +33,29 @@ I love turning ideas into real projects, experimenting with new technologies, an
 
 ### 🎨 Frontend Development
 
-![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,reactnative,tailwind,bootstrap)
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap)
 
 ### ⚙️ Backend Development
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,java,spring,python,flask)
 
+### 📱 Mobile App Development
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+
 ### 🗄️ Databases
 
-![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgres,oracle,firebase)
+![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase)
+![Oracle](https://img.shields.io/badge/Oracle-Database-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 ### 🔧 Development Tools & Platforms
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm,vercel,githubactions)
-
-### 📱 Mobile App Development
-
-![Mobile](https://skillicons.dev/icons?i=reactnative,expo,androidstudio)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm,vercel)
 
 ### 💻 Programming Languages
 
-![Languages](https://skillicons.dev/icons?i=javascript,typescript,java,python)
+![Languages](https://skillicons.dev/icons?i=javascript,typescript,java,python)        
 
 ---
 
